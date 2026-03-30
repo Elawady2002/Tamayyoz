@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Star Badge">
+<rect x="0.5" y="0.5" width="15" height="15" rx="5.5" fill="var(--fill-0, #FFF2DD)"/>
+<rect x="0.5" y="0.5" width="15" height="15" rx="5.5" stroke="var(--stroke-0, #F8C879)"/>
+<path id="Star Icon" d="M8 3L9.46946 5.97746L12.7553 6.45492L10.3776 8.77254L10.9389 12.0451L8 10.5L5.06107 12.0451L5.62236 8.77254L3.24472 6.45492L6.53054 5.97746L8 3Z" fill="var(--fill-0, #F7871B)"/>
+</g>
+</svg>
