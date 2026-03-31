@@ -1,8 +1,8 @@
-import React from 'react';
-import { cn } from '@/lib/utils';
-import { Star, Download, ShoppingCart } from 'lucide-react';
-import { Button } from './button';
-import { Card, CardContent, CardFooter } from './card';
+import React from "react";
+import { cn } from "@/lib/utils";
+import { Star, Download, ShoppingCart } from "lucide-react";
+import { Button } from "./button";
+import { Card, CardContent, CardFooter } from "./card";
 
 interface BookCardProps {
   title: string;
@@ -26,17 +26,20 @@ export const BookCard: React.FC<BookCardProps> = ({
   className,
 }) => {
   return (
-    <Card className={cn(
-      "group overflow-hidden border-none rounded-[16px] bg-white shadow-book transition-all duration-300 hover:-translate-y-1 w-[282px] flex flex-col h-[400px]",
-      className
-    )}>
+    <Card
+      className={cn(
+        "group overflow-hidden border-none rounded-[16px] bg-white shadow-book transition-all duration-300 hover:-translate-y-1 w-[282px] flex flex-col h-[400px]",
+        className,
+      )}
+    >
       {/* Book Cover Area */}
       <div className="relative h-[234px] bg-[#ececf0] overflow-hidden">
-        <img 
-          src={thumbnail} 
-          alt={title} 
+        <img
+          src={thumbnail}
+          alt={title}
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
+
         {/* Yellow Spine - Figma Node 195:12028: Corrected to 10px wide on the left (matches Figma RTL logic) */}
         <div className="absolute top-0 left-0 h-full w-[10px] bg-primary" />
       </div>
@@ -63,7 +66,11 @@ export const BookCard: React.FC<BookCardProps> = ({
               </span>
               <div className="size-7 rounded-full border border-[#cbdef8] bg-[#edf5ff] overflow-hidden">
                 {instructorAvatar ? (
-                  <img src={instructorAvatar} alt={instructorName} className="size-full object-cover" />
+                  <img
+                    src={instructorAvatar}
+                    alt={instructorName}
+                    className="size-full object-cover"
+                  />
                 ) : (
                   <div className="size-full flex items-center justify-center text-[10px] font-bold text-[#2d5198]">
                     {instructorName[0]}
@@ -89,4 +96,4 @@ export const BookCard: React.FC<BookCardProps> = ({
       </CardFooter>
     </Card>
   );
-}
+};
